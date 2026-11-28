@@ -222,10 +222,10 @@ ATmega32-Drivers/
 | DIO                | ✅ Implemented |
 | Timer/Counter      | ✅ Implemented |
 | External Interrupt | ✅ Implemented |
-| USART              | ⬜ Planned     |
+| USART              | ✅ Implemented |
 | ADC                | ✅ Implemented |
 | SPI                | ⬜ Planned     |
-| TWI                | ⬜ Planned     |
+| TWI                | 🚧 In Progress |
 | EEPROM             | 🚧 In Progress |
 | Watchdog Timer     | ✅ Implemented |
 | GIE                | ✅ Implemented |

@@ -224,7 +224,7 @@ ATmega32-Drivers/
 | External Interrupt | ✅ Implemented |
 | USART              | ✅ Implemented |
 | ADC                | ✅ Implemented |
-| SPI                | ⬜ Planned     |
+| SPI                | ✅ Implemented |
 | TWI                | 🚧 In Progress |
 | EEPROM             | 🚧 In Progress |
 | Watchdog Timer     | ✅ Implemented |

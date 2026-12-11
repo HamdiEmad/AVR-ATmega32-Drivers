@@ -225,7 +225,7 @@ ATmega32-Drivers/
 | USART              | ✅ Implemented |
 | ADC                | ✅ Implemented |
 | SPI                | ✅ Implemented |
-| TWI                | 🚧 In Progress |
+| TWI                | ✅ Implemented |
 | EEPROM             | 🚧 In Progress |
 | Watchdog Timer     | ✅ Implemented |
 | GIE                | ✅ Implemented |

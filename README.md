@@ -226,7 +226,7 @@ ATmega32-Drivers/
 | ADC                | ✅ Implemented |
 | SPI                | ✅ Implemented |
 | TWI                | ✅ Implemented |
-| EEPROM             | 🚧 In Progress |
+| EEPROM             | ✅ Implemented |
 | Watchdog Timer     | ✅ Implemented |
 | GIE                | ✅ Implemented |
 
